@@ -1,0 +1,82 @@
+{
+    "name": "vue-tinybase",
+    "version": "0.1.0",
+    "author": {
+        "name": "Nicolai Moraru",
+        "email": "dot.nick.dot.messing@gmail.com"
+    },
+    "license": "MIT",
+    "_id": "vue-tinybase@0.1.0",
+    "maintainers": [
+        {
+            "name": "nickmessing",
+            "email": "dot.nick.dot.messing@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/nickmessing/vue-tinybase#readme",
+    "bugs": {
+        "url": "https://github.com/nickmessing/vue-tinybase/issues"
+    },
+    "dist": {
+        "shasum": "0afa5a1447f97f94920ac1313bb6997d2998b8d0",
+        "tarball": "https://registry.npmjs.org/vue-tinybase/-/vue-tinybase-0.1.0.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-RG2WLzBcyVN8HI86LX9ksMle55q5V3B/6k2+WrfUsT+yfviiYTswax4Uf8XGAtNbOvvkYwvvdP3lNTcjteuWXA==",
+        "signatures": [
+            {
+                "sig": "MEUCIQDvB+LG5+czVyfI8SElmIdy++yEWDY7SIz0GQPGkXiCKAIgCPSDrLUjyKM2YLwzK2a5my1jbPUuphqu7vR8Ijtj3u0=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 18408
+    },
+    "type": "module",
+    "_from": "file:vue-tinybase-0.1.0.tgz",
+    "types": "./dist/main.d.mts",
+    "module": "./dist/main.mjs",
+    "exports": {
+        ".": {
+            "types": "./dist/main.d.mts",
+            "import": "./dist/main.mjs"
+        }
+    },
+    "scripts": {
+        "dev": "NODE_ENV=development tsx watch --clear-screen=false src/main.ts",
+        "lint": "pnpm run lint:path .",
+        "build": "pkgroll",
+        "lint:path": "eslint --ext .ts --fix"
+    },
+    "_npmUser": {
+        "name": "nickmessing",
+        "email": "dot.nick.dot.messing@gmail.com"
+    },
+    "_resolved": "/private/var/folders/pd/h7d9bv5d5rnfj495hqc1yn_w0000gn/T/20ab6fe00d388596b52a9d7c77322378/vue-tinybase-0.1.0.tgz",
+    "_integrity": "sha512-RG2WLzBcyVN8HI86LX9ksMle55q5V3B/6k2+WrfUsT+yfviiYTswax4Uf8XGAtNbOvvkYwvvdP3lNTcjteuWXA==",
+    "repository": {
+        "url": "git+https://github.com/nickmessing/vue-tinybase.git",
+        "type": "git",
+        "directory": "packages/public/vue-tinybase"
+    },
+    "_npmVersion": "10.5.0",
+    "description": "TinyBase Binding for Vue 3",
+    "directories": {},
+    "_nodeVersion": "21.7.1",
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "eslint": "^8.57.0",
+        "pkgroll": "^2.0.2",
+        "typescript": "^5.4.5",
+        "@types/node": "^20.12.7",
+        "@tsconfig/node20": "^20.1.4",
+        "@local/eslint-config-vue-tinybase": "0.0.0"
+    },
+    "peerDependencies": {
+        "tinybase": "^4.8",
+        "@vue/reactivity": "^3.3",
+        "@vue/runtime-core": "^3.3"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/vue-tinybase_0.1.0_1714501255167_0.977655411043258",
+        "host": "s3://npm-registry-packages"
+    }
+}

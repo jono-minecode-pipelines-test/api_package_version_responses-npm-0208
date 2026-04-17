@@ -1,0 +1,99 @@
+{
+    "name": "vue-tinybase",
+    "version": "0.2.0",
+    "author": {
+        "name": "Nicolai Moraru",
+        "email": "dot.nick.dot.messing@gmail.com"
+    },
+    "license": "MIT",
+    "_id": "vue-tinybase@0.2.0",
+    "maintainers": [
+        {
+            "name": "nickmessing",
+            "email": "dot.nick.dot.messing@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/nickmessing/vue-tinybase#readme",
+    "bugs": {
+        "url": "https://github.com/nickmessing/vue-tinybase/issues"
+    },
+    "dist": {
+        "shasum": "15e9fd6e8cbc76236e5b388c4a756c2663ab3a9c",
+        "tarball": "https://registry.npmjs.org/vue-tinybase/-/vue-tinybase-0.2.0.tgz",
+        "fileCount": 8,
+        "integrity": "sha512-6ihCXpf1HxGhy9q3rDKCHSP282Y33024rd6WGdSCPIQAoImY1ipQNB5rhRYAIyvPlDPcrfTUEc03sIxdqP+gnw==",
+        "signatures": [
+            {
+                "sig": "MEUCIDU6Le9BCKYOnzh2mK2EuK3UXt5DB1GF+ot28NFa91wfAiEAq4pQBvGQSsRW55HB27wbGuXbXWtUNw9w4l55Yl4yTI0=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 63584
+    },
+    "type": "module",
+    "_from": "file:vue-tinybase-0.2.0.tgz",
+    "types": "./dist/main.d.mts",
+    "module": "./dist/main.mjs",
+    "exports": {
+        ".": {
+            "types": "./dist/main.d.mts",
+            "import": "./dist/main.mjs"
+        },
+        "./custom-store": {
+            "types": "./dist/custom-store/main.d.mts",
+            "import": "./dist/custom-store/main.mjs"
+        }
+    },
+    "scripts": {
+        "dev": "pkgroll --tsconfig=tsconfig.package.json --watch",
+        "lint": "pnpm run lint:path .",
+        "build": "pkgroll --tsconfig=tsconfig.package.json",
+        "generate": "run-s generate:*",
+        "lint:path": "eslint --ext .ts --fix",
+        "generate:01_format": "pnpm run lint:path src/generated",
+        "generate:00_generate": "tsx scripts/generate/main.ts"
+    },
+    "_npmUser": {
+        "name": "nickmessing",
+        "email": "dot.nick.dot.messing@gmail.com"
+    },
+    "_resolved": "/private/var/folders/pd/h7d9bv5d5rnfj495hqc1yn_w0000gn/T/3a916bced331d1b44d198ebd60f46d7d/vue-tinybase-0.2.0.tgz",
+    "_integrity": "sha512-6ihCXpf1HxGhy9q3rDKCHSP282Y33024rd6WGdSCPIQAoImY1ipQNB5rhRYAIyvPlDPcrfTUEc03sIxdqP+gnw==",
+    "repository": {
+        "url": "git+https://github.com/nickmessing/vue-tinybase.git",
+        "type": "git",
+        "directory": "packages/public/vue-tinybase"
+    },
+    "_npmVersion": "10.5.0",
+    "description": "TinyBase Binding for Vue 3",
+    "directories": {},
+    "_nodeVersion": "21.7.1",
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "tsx": "^4.9.0",
+        "eslint": "^8.57.0",
+        "mkdirp": "^3.0.1",
+        "rimraf": "^5.0.5",
+        "pkgroll": "^2.0.2",
+        "node-fetch": "^3.3.2",
+        "typescript": "^5.4.5",
+        "@types/node": "^20.12.7",
+        "@babel/types": "^7.24.5",
+        "@babel/parser": "^7.24.5",
+        "@babel/traverse": "^7.24.5",
+        "@babel/generator": "^7.24.5",
+        "@tsconfig/node20": "^20.1.4",
+        "@types/babel__traverse": "^7.20.5",
+        "@types/babel__generator": "^7.6.8",
+        "@local/eslint-config-vue-tinybase": "0.0.0"
+    },
+    "peerDependencies": {
+        "tinybase": "^4.8",
+        "@vue/reactivity": "^3.3",
+        "@vue/runtime-core": "^3.3"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/vue-tinybase_0.2.0_1715165278027_0.8001060878284356",
+        "host": "s3://npm-registry-packages"
+    }
+}

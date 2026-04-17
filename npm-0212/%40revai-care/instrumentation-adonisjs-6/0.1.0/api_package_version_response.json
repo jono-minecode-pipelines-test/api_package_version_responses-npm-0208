@@ -1,0 +1,200 @@
+{
+    "name": "@revai-care/instrumentation-adonisjs-6",
+    "version": "0.1.0",
+    "keywords": [
+        "instrumentation",
+        "adonisjs",
+        "adonisjs-core",
+        "nodejs",
+        "opentelemetry",
+        "profiling",
+        "tracing"
+    ],
+    "author": {
+        "name": "REVAI"
+    },
+    "license": "MIT",
+    "_id": "@revai-care/instrumentation-adonisjs-6@0.1.0",
+    "maintainers": [
+        {
+            "name": "revai_sergio",
+            "email": "stkaczek@revaicare.com"
+        },
+        {
+            "name": "mauricio_giana",
+            "email": "mgiana@revaicare.com"
+        },
+        {
+            "name": "agustinreynaud",
+            "email": "areynaud@revaicare.com"
+        },
+        {
+            "name": "marianoozamis",
+            "email": "mozamis@revaicare.com"
+        },
+        {
+            "name": "jfolgado",
+            "email": "jfolgado@revaicare.com"
+        },
+        {
+            "name": "imillan",
+            "email": "imillan@revaicare.com"
+        },
+        {
+            "name": "gonzalo-baldiviezo",
+            "email": "gbaldiviezo@revaicare.com"
+        },
+        {
+            "name": "rcontreras_",
+            "email": "rcontreras@revaicare.com"
+        },
+        {
+            "name": "marinamillan",
+            "email": "mmillan@revaicare.com"
+        },
+        {
+            "name": "darenarevaicare",
+            "email": "darena@revaicare.com"
+        },
+        {
+            "name": "scorrea_revaicare",
+            "email": "scorrea@revaicare.com"
+        },
+        {
+            "name": "jandrader",
+            "email": "jandrade@revaicare.com"
+        },
+        {
+            "name": "jorgebaccaro",
+            "email": "jbaccaro@revaicare.com"
+        },
+        {
+            "name": "emibarea",
+            "email": "ebarea@revaicare.com"
+        },
+        {
+            "name": "lmunozrevai",
+            "email": "lmunoz@revaicare.com"
+        },
+        {
+            "name": "dcerutti",
+            "email": "dcerutti@revaicare.com"
+        },
+        {
+            "name": "martinrevai",
+            "email": "martin@revaicare.com"
+        },
+        {
+            "name": "nsalinas",
+            "email": "nsalinas@revaicare.com"
+        },
+        {
+            "name": "aorionte",
+            "email": "aorionte@revaicare.com"
+        },
+        {
+            "name": "federico-acosta-revai",
+            "email": "facosta@revaicare.com"
+        },
+        {
+            "name": "ecuvillier",
+            "email": "ecuvillier@revaicare.com"
+        }
+    ],
+    "c8": {
+        "exclude": [
+            "tests/**"
+        ],
+        "reporter": [
+            "text",
+            "html"
+        ]
+    },
+    "np": {
+        "tag": "latest",
+        "branch": "main",
+        "message": "chore(release): %s",
+        "anyBranch": false
+    },
+    "dist": {
+        "shasum": "f2300daf41c7fc72e7a67df474bdadc4567ae31e",
+        "tarball": "https://registry.npmjs.org/@revai-care/instrumentation-adonisjs-6/-/instrumentation-adonisjs-6-0.1.0.tgz",
+        "fileCount": 12,
+        "integrity": "sha512-F8zPnBdSkacn7hxdJmuUCOPuShOwyTdYaGzldqz09hNzrmlBv1ZwhBJfcgTcqlh93mFYrNvsEPvFt/3eD4CzwA==",
+        "signatures": [
+            {
+                "sig": "MEYCIQDbBoRj7/v5oi4YEQGCpjWDz9CKH5cy/NE/+owSNSxVhAIhAIo5IwD9VaoC4hjkdwIYTSD2L09GQkzjw75o9XeJX436",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 23472
+    },
+    "main": "build/src/index.js",
+    "type": "module",
+    "types": "build/src/index.d.ts",
+    "engines": {
+        "node": ">=18.16.0"
+    },
+    "gitHead": "06f897bf88b837343d5e54cfa1dd97d10980a597",
+    "scripts": {
+        "lint": "eslint . --ext=.ts",
+        "test": "node --experimental-vm-modules node_modules/.bin/jest",
+        "build": "tsc -p tsconfig.build.json",
+        "clean": "rm -rf build",
+        "format": "prettier --write .",
+        "pretest": "npm run lint",
+        "release": "np",
+        "version": "npm run build",
+        "prebuild": "npm run lint && npm run clean",
+        "postbuild": "npm run copy:templates",
+        "typecheck": "tsc --noEmit",
+        "quick:test": "node --import=./tsnode.esm.js --enable-source-maps bin/test.ts",
+        "copy:templates": "copyfiles \"stubs/**/*.stub\" build",
+        "prepublishOnly": "npm run build"
+    },
+    "_npmUser": {
+        "name": "lmunozrevai",
+        "email": "lmunoz@revaicare.com"
+    },
+    "_npmVersion": "10.9.0",
+    "description": "OpenTelemetry instrumentation for Adonisjs server side applications framework",
+    "directories": {},
+    "_nodeVersion": "22.12.0",
+    "dependencies": {
+        "ts-node": "^10.9.2",
+        "@opentelemetry/instrumentation": "^0.57.2",
+        "@opentelemetry/semantic-conventions": "^1.27.0"
+    },
+    "eslintConfig": {
+        "extends": "@adonisjs/eslint-config/package"
+    },
+    "publishConfig": {
+        "tag": "latest",
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "eslint": "^7.32.0",
+        "rimraf": "5.0.10",
+        "ts-jest": "^29.3.0",
+        "copyfiles": "^2.4.1",
+        "typescript": "^5.8.2",
+        "@types/jest": "^29.5.14",
+        "@types/node": "^22.13.13",
+        "@adonisjs/core": "^6.2.0",
+        "@adonisjs/tsconfig": "^1.2.1",
+        "@opentelemetry/api": "^1.3.0",
+        "@adonisjs/assembler": "^7.0.0",
+        "@adonisjs/eslint-config": "^1.2.1",
+        "@adonisjs/prettier-config": "^1.2.1",
+        "@typescript-eslint/eslint-plugin": "^6.21.0",
+        "@typescript-eslint/typescript-estree": "^8.28.0"
+    },
+    "peerDependencies": {
+        "@opentelemetry/api": "^1.3.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/instrumentation-adonisjs-6_0.1.0_1743101281487_0.3820680072367564",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}
